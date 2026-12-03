@@ -1,7 +1,7 @@
 # DevOps Git and GitHub Project
 
 ## project status
-Ready
+Developer A update
 ## Project Description
 This project is created to practice Git and GitHub workflow.
 
